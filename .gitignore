@@ -1,0 +1,28 @@
+# Unreal Engine generated files
+/Binaries/
+/Intermediate/
+/DerivedDataCache/
+/Saved/
+
+# Visual Studio, Rider, and VS Code
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.user
+*.userprefs
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini

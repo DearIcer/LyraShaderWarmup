@@ -1,0 +1,15 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Lyra Shader Warmup",
+	"Description": "Warms up render pipeline states before showing the main menu.",
+	"Category": "Rendering",
+	"CanContainContent": false,
+	"Modules": [
+		{ "Name": "LyraShaderWarmup", "Type": "ClientOnly", "LoadingPhase": "Default" }
+	],
+	"Plugins": [
+		{ "Name": "CommonGame", "Enabled": true }
+	]
+}
